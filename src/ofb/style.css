@@ -1034,3 +1034,15 @@ summary:focus-visible,
 .ofb-table--runs summary {
   white-space: nowrap;
 }
+
+.ofb-byline {
+  margin: 0 0 16px;
+  font-size: 14px;
+  color: var(--ofb-muted);
+}
+
+.ofb-byline a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

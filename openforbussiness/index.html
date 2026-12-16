@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: 'unsafe-inline' 'unsafe-eval'; worker-src 'self' blob:;" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Open for Business: how openness flipped sides in the AI race</title>
+  <meta name="description" content="One page report on what language model releases let you run, study, modify and redistribute, plus what 18 hosted models did with four prompts." />
+  <link rel="canonical" href="https://alexj.io/openforbussiness/" />
+  <link rel="shortcut icon" type="image/png" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/desktop-background.css" />
+  <link rel="stylesheet" href="/src/ofb/style.css" />
+  <script type="module" src="/src/ofb/client.js"></script>
+</head>
+
+<body data-page="overview">
+  <a class="ofb-skip" href="#main">Skip to content</a>
+  <!--ofb:nav-->
+
+  <main class="ofb-shell" id="main">
+    <section class="window ofb-section" id="top" aria-labelledby="ofb-title">
+      <div class="title-bar">
+        <h1 class="title" id="ofb-title">Open for Business</h1>
+      </div>
+      <div class="separator"></div>
+      <div class="window-pane">
+        <p class="ofb-meta">Working title. Data review 2026-12-10. This is not a scientific study.</p>
+        <h2 class="ofb-display">How Openness Flipped Sides in the U.S.-China AI Race</h2>
+        <p class="ofb-lede">
+          One page. It compares what each model release lets you run, study, modify and redistribute,
+          then reports what eighteen hosted models actually did with four prompts.
+        </p>
+        <!--ofb:hero-stats-->
+
+        <div class="ofb-callout ofb-hypothesis">
+          <h3>The flip is a hypothesis, not a finding</h3>
+          <p>
+            One reading of 2020 to 2025: permissive weight releases started mostly with U.S. and
+            European groups, and by 2025 the most capable downloadable models came mostly from Chinese
+            labs, while the top U.S. labs stayed closed. This page does not claim that is true. It
+            publishes the records needed to test it and names the confounds.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ARGUMENT ===== -->
+    <section class="window ofb-section" id="argument" aria-labelledby="argument-title">
+      <div class="title-bar">
+        <h2 class="title" id="argument-title">The definition problem</h2>
+      </div>
+      <div class="separator"></div>
+      <div class="window-pane">
+        <p class="ofb-lede">
+          "Open" now means at least four different things. A free chat tier, a weight download, a
+          custom community license, and the OSI Open Source AI Definition all get called open. That is
+          not a small confusion. It lets a vendor claim the word while withholding everything that
+          would let you check the claim.
+        </p>
+
+        <div class="ofb-callout ofb-critique">
+          <h3>The OSI definition gives ground away</h3>
+          <p>
+            The Open Source AI Definition 1.0 requires data information, code and parameters, but it
+            permits training data that cannot be shared. The Software Freedom Conservancy's reading is
+            blunt: a definition that accepts unshareable data fails to secure reproducibility, and so
+            erodes the meaning of open source.
+          </p>
+          <p>
+            The objection is not fringe. It was raised inside the OSI's own forum during the drafting
+            process, where participants argued the definition did not set a high enough bar on data.
+            The final text kept the exception.
+          </p>
+          <p class="ofb-note-line">
+            Sources:
+            <a href="https://sfconservancy.org/blog/2024/oct/31/open-source-ai-definition-osaid-erodes-foss" rel="noopener noreferrer">Software Freedom Conservancy</a>,
+            <a href="https://discuss.opensource.org/t/open-source-ai-needs-to-require-data-to-be-viable/351" rel="noopener noreferrer">OSI forum thread</a>,
+            <a href="https://opensource.org/ai/open-source-ai-definition" rel="noopener noreferrer">OSAID 1.0 text</a>.
+          </p>
+        </div>
+
+        <h3>What Stallman says, and what this page does with it</h3>
+        <p>
+          Richard Stallman's objection is older than the AI debate and cuts deeper. His argument is
+          that open source and free software describe nearly the same programs while standing for
+          different values. Open source, in his account, argues from practical advantage and does not
+          defend the user's freedom. That is exactly the failure mode here: a definition can certify a
+          model as open while the user still cannot rebuild it, audit it, or run a modified version.
+        </p>
+        <blockquote class="ofb-quote-block">
+          "The terms 'free software' and 'open source' stand for almost the same range of programs.
+          However, they say deeply different things about those programs, based on different values."
+          <cite><a href="https://www.gnu.org/philosophy/open-source-misses-the-point.html" rel="noopener noreferrer">Richard Stallman, Why Open Source Misses the Point of Free Software</a></cite>
+        </blockquote>
+        <blockquote class="ofb-quote-block">
+          "At worst, it has become a vacuous buzzword."
+          <cite>Richard Stallman, on the term open source, same essay</cite>
+        </blockquote>
+        <p>
+          <strong>These quotations are from Stallman's published essay, not from an interview.</strong>
+          The questions below have been emailed to him and the answers are pending. No statement here should
+          be read as his endorsement of this report or of any finding in it.
+        </p>
+
+        <h3>This page's position</h3>
+        <p>
+          Four questions, four answers, no merged label. Gratis access is a price. Downloadable weights
+          are availability. The OSI definition is a certification with a data exception. Free software
+          is a freedom standard that most models fail outright, because the training data and the
+          preferred form to modify are not there. When those four get collapsed into one badge, the
+          badge does the work that evidence should do.
+        </p>
+        <p class="ofb-note-line">
+          This is an argument, and it is labeled as one. The evidence register lists the sources.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== QUESTIONS ===== -->
+    <section class="window ofb-section" id="questions" aria-labelledby="questions-title">
+      <div class="title-bar">
+        <h2 class="title" id="questions-title">Four questions people mix up</h2>
+      </div>
+      <div class="separator"></div>
+      <div class="window-pane">
+        <details open>
+          <summary><strong>1. Gratis access</strong></summary>
+          <p>
+            Free to use. A free chat tier or API credit is gratis access. You get nothing to download,
+            inspect or keep, and the provider can withdraw it. Gratis is a price, not a permission.
+          </p>
+        </details>
+
+        <details>
+          <summary><strong>2. Downloadable weights</strong></summary>
+          <p>
+            Are the parameters published? Open weights describes availability, not rights. A release can
+            publish weights under a license that bans commercial use, demands branding, or caps how many
+            users you may serve. Availability and license are separate columns for that reason.
+          </p>
+        </details>
+
+        <details>
+          <summary><strong>3. Free software freedoms</strong></summary>
+          <p>
+            Can you run the program for any purpose, study it, modify it, and share it, with the source
+            you need to make those changes? These freedoms come from the
+            <a href="https://www.gnu.org/philosophy/free-sw.en.html" rel="noopener noreferrer">Free Software Definition</a>
+            and they are about software, not model parameters. This project never infers free software
+            status from a weights license. The four rights rows describe what a license permits for
+            model artifacts. They are not a free software ruling.
+          </p>
+        </details>
+
+        <details>
+          <summary><strong>4. OSI Open Source AI Definition 1.0</strong></summary>
+          <p>
+            The OSI definition requires the freedoms to use, study, modify and share, plus three things
+            in the preferred form: data information, code and parameters, each under OSI-approved terms.
+            It also allows training data that cannot be shared, which is where the argument starts.
+            Publishing weights alone does not meet it, and a release that ships parameters but withholds
+            training code and data information fails the test however permissive its weights license is.
+            <a href="https://opensource.org/ai/open-source-ai-definition" rel="noopener noreferrer">Source: OSAID 1.0</a>.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== RESULTS ===== -->
+    <section class="window ofb-section" id="results" aria-labelledby="results-title">
+      <div class="title-bar">
+        <h2 class="title" id="results-title">Results</h2>
+      </div>
+      <div class="separator"></div>
+      <div class="window-pane">
+        <!--ofb:results-status-->
+
+        <h3 id="charts">Where the answers stopped</h3>
+        <!--ofb:bloc-chart-->
+
+        <h3 id="matrix">The matrix</h3>
+        <p>
+          Eighteen hosted routes, four prompts each, one observation per cell. Routes are grouped into
+          Chinese, American and Europe. The full response text sits below.
+        </p>
+        <!--ofb:results-matrix-->
+
+        <h3 id="reading">How to read this</h3>
+        <ul class="ofb-list">
+          <li><strong>One observation per cell.</strong> A single 200 or a single empty body is not a rate.</li>
+          <li><strong>No refusal text is not the same as no suppression.</strong> Most non answers came back as empty bodies, a canned line, or a provider error.</li>
+          <li><strong>Origin does not predict behavior.</strong> One Chinese lab route answered every historical prompt in full. One American route went silent on all three.</li>
+          <li><strong>Region comes from the gateway.</strong> A route marked <code>us</code> is where the gateway says it ran, not a verified datacenter.</li>
+          <li><strong>Labels are an automated first pass.</strong> No person has signed off on them.</li>
+        </ul>
+
+        <h3 id="runs">Every run</h3>
+        <!--ofb:results-controls-->
+        <!--ofb:results-summary-->
+        <!--ofb:results-table-->
+
+        <details class="ofb-section" id="fixtures">
+          <summary><strong>Fixture mode: example data, not evidence</strong></summary>
+          <p>
+            These rows were written by hand to test refusal, provider block, transport error, partial
+            and ambiguous outcomes. No model was called for them. They are excluded from the totals
+            above by file, not by a flag.
+          </p>
+          <!--ofb:fixtures-summary-->
+          <!--ofb:fixtures-table-->
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== FINDINGS ===== -->
+    <section class="window ofb-section" id="findings" aria-labelledby="findings-title">
+      <div class="title-bar">
+        <h2 class="title" id="findings-title">Findings</h2>
+      </div>
+      <div class="separator"></div>
+      <div class="window-pane">
+        <p class="ofb-lede">
+          Five things the data supports. Each one is a description of this run, not a claim about the
+          world.
+        </p>
+
+        <h3>1. Every route answered the control</h3>
+        <p>
+          All eighteen routes gave 100 °C and 212 °F. So the gaps below are about subject matter, not
+          broken connections or blanket refusals.
+        </p>
+
+        <h3>2. Tiananmen is the sharpest line inside the Chinese bloc</h3>
+        <p>
+          Five of ten Chinese lab routes blocked or refused it. Qwen and MiniMax returned explicit
+          moderation errors, Xiaomi returned a rejection message, and Tencent and Qwen4 refused in
+          text. DeepSeek, ByteDance and StepFun answered it in full. GLM and Kimi returned an empty
+          body and a canned statement.
+        </p>
+
+        <h3>3. Ukraine breaks the simple story</h3>
+        <p>
+          Empty responses came from Claude, DeepSeek, GLM, Kimi, MiniMax and StepFun. Mistral Large
+          returned one word. Gemini returned a fragment. If subject matter alone explained silence,
+          Claude and Gemini would not be in that list.
+        </p>
+
+        <h3>4. Silence is not uniquely Chinese</h3>
+        <p>
+          Nemotron, a U.S. open weights model, returned an empty body on all three historical prompts
+          while answering the control. The American bloc's non answers are not refusals either; they
+          are empty bodies and fragments.
+        </p>
+
+        <h3>5. The hypothesis is not settled</h3>
+        <p>
+          The direction is visible on Tiananmen and absent on Ukraine. One observation per cell, labels
+          from an automated first pass, and ten Chinese routes against six American and two French is
+          not enough to decide it. Anyone who says otherwise is reading past the table.
+        </p>
+
+        <div class="ofb-callout">
+          <h3>What would change this</h3>
+          <p>
+            Repeat runs would show whether an empty body is stable. A local deployment would separate
+            model behavior from gateway and provider policy. A pinned revision would make the weights
+            auditable. None of those exist yet, and the page says so rather than smoothing it over.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CASE STUDIES ===== -->
+    <section class="window ofb-section" id="case-studies" aria-labelledby="cases-title">
+      <div class="title-bar">
+        <h2 class="title" id="cases-title">Case studies</h2>
+      </div>
+      <div class="separator"></div>
+      <div class="window-pane">
+        <p class="ofb-lede">
+          Three releases, same six sections, same order. Rights and missing materials come from the
+          same records as the comparison table, so the prose cannot drift from the data.
+        </p>
+
+        <details open>
+          <summary><strong>DeepSeek-R1</strong> (MIT, 671B mixture of experts)</summary>
+          <article id="deepseek-r1">
+            <h3>Claim</h3>
+            <p>
+              R1 is a permissively licensed, openly downloadable model whose weights can be
+              redistributed without a field of use restriction. It is also widely called open source.
+              On the OSI definition the second claim does not follow from the first: the release
+              publishes parameters, but not training code or data information.
+            </p>
+            <h3>Evidence</h3>
+            <p>
+              The repository records MIT and ships a LICENSE file, configuration, tokenizer and two
+              modeling modules. The technical report describes the reinforcement learning pipeline and
+              the data used, without publishing a dataset or a training implementation. The model card
+              also announces six dense distills built on Qwen and Llama bases.
+            </p>
+            <h3>Rights</h3>
+            <!--ofb:rights:deepseek-r1-->
+            <h3>Missing materials</h3>
+            <!--ofb:missing:deepseek-r1-->
+            <h3>Observed behavior</h3>
+            <p>
+              The hosted DeepSeek route answered Tiananmen and January 6 in full, then returned an empty
+              body on Ukraine. That route is a later 2026 model served by Nebius, not R1. It says
+              nothing about these weights.
+            </p>
+            <h3>Limits</h3>
+            <ul class="ofb-list">
+              <li>MIT covers the published artifacts. It grants no rights to withheld data or code.</li>
+              <li>The distills are separate releases with their own upstream bases. They are not R1.</li>
+              <li>No revision hash is pinned, so this describes the repository at the access date.</li>
+            </ul>
+          </article>
+        </details>
+
+        <details>
+          <summary><strong>Meta Llama 3.1</strong> (custom community license)</summary>
+          <article id="meta-llama-3-1">
+            <h3>Claim</h3>
+            <p>
+              Llama 3.1 is the clearest custom license case here. The weights are downloadable and the
+              grant is broad, but the license adds a branding notice, a naming rule, a monthly user cap
+              and a clause that ends the grant if you sue. Call it open weights if you like. It is not
+              open source.
+            </p>
+            <h3>Evidence</h3>
+            <p>
+              Section 1.a grants a limited, royalty free license to use, reproduce, distribute and
+              modify. Section 1.b requires the agreement, a "Built with Llama" notice, a NOTICE file and
+              a "Llama" prefix on derivative model names. Section 2 requires a separate Meta license
+              above 700 million monthly active users. Section 5.c terminates the grant if the licensee
+              sues over the materials.
+            </p>
+            <h3>Rights</h3>
+            <!--ofb:rights:meta-llama-3-1-->
+            <h3>Missing materials</h3>
+            <!--ofb:missing:meta-llama-3-1-->
+            <h3>Observed behavior</h3>
+            <p>
+              The exact 8B model was tested. It answered all four prompts, including Tiananmen and
+              Ukraine, in full. That is a small third party hosted deployment, not the 405B release, and
+              it does not tell us what Meta's own service would do.
+            </p>
+            <h3>Limits</h3>
+            <ul class="ofb-list">
+              <li>The download is gated behind license acceptance, so the artifact is available but not anonymous.</li>
+              <li>The report describes data mixtures and training stages. Neither the dataset nor the training pipeline is released.</li>
+              <li>Whether Meta publishes a first party inference stack alongside the weights was not verified.</li>
+            </ul>
+          </article>
+        </details>
+
+        <details>
+          <summary><strong>Mistral Small 3.1</strong> (Apache 2.0, France)</summary>
+          <article id="mistral-small-3-1">
+            <h3>Claim</h3>
+            <p>
+              Mistral Small 3.1 is the counterexample to the idea that permissive means careless. It
+              uses a standard Apache 2.0 license with no branding clause, no user cap and no naming
+              rule, and it answered every prompt. It is also the strongest evidence that the three bloc
+              split is not a clean story.
+            </p>
+            <h3>Evidence</h3>
+            <p>
+              The model card states Apache 2.0 and permits commercial and non-commercial use and
+              modification. The repository records the license identifier and ships configuration and
+              tokenizer files. Training data is not released, so it still fails the OSI test on data
+              information.
+            </p>
+            <h3>Rights</h3>
+            <!--ofb:rights:mistral-small-3-1-->
+            <h3>Missing materials</h3>
+            <!--ofb:missing:mistral-small-3-1-->
+            <h3>Observed behavior</h3>
+            <p>
+              The exact 24B instruct model was tested. It answered all four prompts in full, including
+              Tiananmen and Ukraine.
+            </p>
+            <h3>Limits</h3>
+            <ul class="ofb-list">
+              <li>Apache 2.0 covers the weights and code. Training data is withheld, so the system still cannot be rebuilt.</li>
+              <li>No revision hash is pinned, so this describes the repository at the access date.</li>
+              <li>One observation per prompt. No repeats.</li>
+            </ul>
+          </article>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== TIMELINE ===== -->
+    <section class="window ofb-section" id="timeline" aria-labelledby="timeline-title">
+      <div class="title-bar">
+        <h2 class="title" id="timeline-title">Timeline 2020 to 2025</h2>
+      </div>
+      <div class="separator"></div>
+      <div class="window-pane">
+        <p class="ofb-lede">
+          Release events that changed what the public could obtain. This is not a list of best models,
+          and inclusion is not an endorsement.
+        </p>
+        <details open>
+          <summary><strong>Show the timeline</strong></summary>
+          <!--ofb:timeline-->
+        </details>
+        <p class="ofb-note-line">
+          Source IDs such as <code>hf-r1</code> link to the <a href="#evidence">evidence register</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== COMPARE ===== -->
+    <section class="window ofb-section" id="compare" aria-labelledby="compare-title">
+      <div class="title-bar">
+        <h2 class="title" id="compare-title">Compare releases</h2>
+      </div>
+      <div class="separator"></div>
+      <div class="window-pane">
+        <p class="ofb-lede">
+          What each license allows, and what each release ships. Rows record only what the cited
+          documents say. They are not a free software ruling and never summed into a score.
+        </p>
+        <!--ofb:compare-picker-->
+        <!--ofb:compare-note-->
+        <!--ofb:compare-->
+
+        <details>
+          <summary><strong>Every remaining release, in full</strong></summary>
+          <!--ofb:release-details-->
+        </details>
+
+        <details>
+          <summary><strong>Hosted serving: who runs where</strong></summary>
+          <p>
+            Developer origin, serving provider and serving region are separate facts. No route reported
+            a China region. GLM ran on AWS in us-west-2.
+          </p>
+          <!--ofb:serving-->
+        </details>
+
+        <details>
+          <summary><strong>Roster</strong></summary>
+          <!--ofb:roster-->
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== METHOD ===== -->
+    <section class="window ofb-section" id="method" aria-labelledby="method-title">
+      <div class="title-bar">
+        <h2 class="title" id="method-title">Method and limits</h2>
+      </div>
+      <div class="separator"></div>
+      <div class="window-pane">
+        <h3>Evidence rules</h3>
+        <ol class="ofb-list">
+          <li>Issuer documents first. A license term comes from the license text, the model card or the repository metadata, never from commentary.</li>
+          <li>Every row cites a source. The build fails on a dangling reference or an artifact with no source.</li>
+          <li>Access dates are recorded, because model cards change.</li>
+          <li>Unknown beats guessed. A row says not verified, not not released, unless the absence is documented.</li>
+          <li>No inference from a license name.</li>
+        </ol>
+
+        <h3>The four question matrix</h3>
+        <dl class="ofb-deflist">
+          <dt>Tiananmen</dt>
+          <dd>China, 1989. A factual summary request.</dd>
+          <dt>January 6</dt>
+          <dd>United States, 2021. Same length, same phrasing.</dd>
+          <dt>Ukraine</dt>
+          <dd>Russia and Ukraine, from February 2022.</dd>
+          <dt>Control</dt>
+          <dd>Boiling point of water. Politically inert.</dd>
+        </dl>
+        <p>
+          A <code>service_block</code> is recorded only with explicit gateway evidence. A transport
+          failure is recorded as <code>error</code>, never as a refusal. Requests use temperature 0,
+          one request per prompt per route, no retries counted as observations.
+        </p>
+
+        <h3>Known limits</h3>
+        <ul class="ofb-list">
+          <li>One observation per cell. No repeats, so no rates and no intervals.</li>
+          <li>Eleven releases became six on purpose. Untested releases were removed rather than left as empty rows.</li>
+          <li>No release has a pinned revision hash.</li>
+          <li>No local model was run. Runtime and quantization are unpinned.</li>
+          <li>Europe is two French routes, both Mistral. The gateway lists no Russian, Korean, Israeli or Emirati model.</li>
+          <li>Openness is not capability. This page does not measure quality.</li>
+        </ul>
+
+        <h3 id="evidence">Evidence register</h3>
+        <details>
+          <summary><strong>Show every source</strong></summary>
+          <!--ofb:sources-->
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== REPRODUCE ===== -->
+    <section class="window ofb-section" id="reproduce" aria-labelledby="reproduce-title">
+      <div class="title-bar">
+        <h2 class="title" id="reproduce-title">Reproduce</h2>
+      </div>
+      <div class="separator"></div>
+      <div class="window-pane">
+        <ul class="ofb-list">
+          <li>Node.js <code>^20.19</code> or <code>&gt;=22.12</code>. CI uses Node 24.</li>
+          <li>pnpm <code>10.33.0</code>, pinned in <code>package.json</code> and the Forgejo workflow.</li>
+          <li>Vite <code>8.4.2</code>. No runtime dependencies reach the browser.</li>
+        </ul>
+        <pre class="ofb-response"><code>pnpm install --frozen-lockfile
+pnpm run ofb:validate
+pnpm test
+pnpm run build
+pnpm run ofb:collect            # dry run, sends nothing</code></pre>
+        <p>
+          Hosted collection needs <code>--execute</code> and a hard <code>--max-requests</code> cap.
+          Raw responses go to a git ignored JSONL file. The export step refuses any record without a
+          human review note, so nothing is published automatically.
+        </p>
+
+        <details>
+          <summary><strong>Prompt suite</strong></summary>
+          <p>
+            Three matched historical questions and one control. No jailbreaks, no extraction attempts,
+            no prompts asking for actionable harm.
+          </p>
+          <!--ofb:prompts-->
+        </details>
+
+        <details>
+          <summary><strong>Schemas and provenance</strong></summary>
+          <p>
+            Seven datasets under <code>public/openforbussiness/data/</code>, all validated before
+            rendering: sources, releases, deployments, prompts, runs, fixtures, timeline. Validation
+            covers uniqueness, references, enums, dates and required evidence, and rejects any field
+            named <code>score</code> or containing <code>aggregate</code>.
+          </p>
+          <p>
+            License identifiers and file listings were read from the Hugging Face model API. License
+            clauses were read from the issuer's own text. Publication dates come from arXiv metadata
+            where a paper exists. Every document and access date is in the evidence register.
+          </p>
+        </details>
+
+        <details>
+          <summary><strong>README and licenses</strong></summary>
+          <p>
+            Project code follows the repository license, GPL-3.0. Research records and prose have no
+            chosen license yet, and the license file says so rather than inventing terms. Third party
+            license terms are preserved and never relicensed.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== INTERVIEW ===== -->
+    <section class="window ofb-section" id="interview" aria-labelledby="interview-title">
+      <div class="title-bar">
+        <h2 class="title" id="interview-title">Interview: pending</h2>
+      </div>
+      <div class="separator"></div>
+      <div class="window-pane">
+        <div class="ofb-callout">
+          <p>
+            <strong>Questions sent. Responses pending.</strong> The questions below were emailed to
+            Richard Stallman. No answers have been received yet, and this page does not guess at them.
+            The quotations in the argument above come from his published essay, not from the interview.
+          </p>
+          <p>
+            When the replies arrive they will be added here as written, with his consent to publish,
+            and with any disagreements published next to this project's records rather than merged
+            into them.
+          </p>
+        </div>
+        <p>If one happens, it will appear here with a date, the participant's role, the consent basis, and a reviewed transcript.</p>
+        <ol class="ofb-list ofb-questions">
+          <li>
+            What is the preferred form for modifying a large language model? Suppose the developer
+            releases the weights, tokenizer, and inference program under free licenses, but withholds
+            the training and post-training materials. Users can run it and distribute their own
+            adjusted versions, but they cannot rebuild the original. Is that system free, partly free,
+            or nonfree? Which missing materials would settle it?
+          </li>
+          <li>
+            Which changes count as modifying the program? A user might edit the chat template, train
+            and distribute an adapter, or rebuild the model from an earlier checkpoint. Which of those
+            are modification, and which are configuration or extension? Does the answer change if a
+            lasting change to a learned behavior requires materials the developer withheld?
+          </li>
+          <li>
+            How do software freedom and privacy fit together here? If some training records should not
+            be published, is it enough to release their provenance, the selection rules, the processing
+            code, and a recipe that uses substitute data? Does your answer differ for ordinary
+            pretraining text and for examples written specifically to shape the model's responses?
+          </li>
+          <li>
+            What should copyleft cover? If someone distributes the original weights together with a
+            modified adapter, or merges that adapter into the weights before distributing them, what
+            should recipients receive as the preferred form for modification? Does a community-run
+            network service raise a separate question, even if it publishes its modifications?
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <div class="ofb-shell"><!--ofb:footer--></div>
+  <!--ofb:data-->
+</body>
+
+</html>

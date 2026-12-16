@@ -9,7 +9,6 @@ const IMAGE_CACHE = 'images-v5';
 const urlsToCache = [
   '/',
   '/index.html',
-  '/index.css',
   '/utils.js',
   '/mac-click.css',
   '/manifest.json',

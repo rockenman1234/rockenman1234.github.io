@@ -1,0 +1,36 @@
+name: Publish
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  publish:
+    runs-on: codeberg-tiny
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Install pnpm
+        run: npm install -g pnpm@10.33.0
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build
+        run: pnpm run build
+
+      - name: Deploy to pages branch
+        run: |
+          cd dist
+          git init --initial-branch=pages
+          git config user.name "Forgejo CI"
+          git config user.email "ci@noreply.codeberg.org"
+          git remote add origin "https://forgejo-ci:${{ secrets.GITHUB_TOKEN }}@codeberg.org/rockenman1234/pages.git"
+          git add --all
+          git commit -m "Deploy: $(date -u '+%Y-%m-%d %H:%M:%S UTC')"
+          git push --force origin pages

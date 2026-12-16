@@ -16,8 +16,7 @@
 ```
 
 👋 Hi! I'm Alex!
-Computer Engineering Student at the Georgia Institute of Technology.
-Threads: Cyber Security + Systems and Architecture.
+Student at the Georgia Institute of Technology.
 
 ## Quick Links
 => mailto:kjenkins60@gatech.edu Email
@@ -118,8 +117,8 @@ Presented at Clayton State University Student Success Conference 2023, studying 
 => https://github.com/rockenman1234/Capstone-Presentations/blob/main/Clayton_State_University/Metacognition/Manifest_SSC-2023.pdf View Manifest
 
 ## Résumé
-=> https://rockenman1234.github.io/Resume__Brief.pdf Brief Resume (PDF)
-=> https://rockenman1234.github.io/Resume.pdf Full Resume (PDF)
+=> https://alexj.io/Resume__Brief.pdf Brief Resume (PDF)
+=> https://alexj.io/Resume.pdf Full Resume (PDF)
 
 ## Notes
 * Systems programming knowledge and practical AI/LLM education.
@@ -138,4 +137,4 @@ Presented at Clayton State University Student Success Conference 2023, studying 
 To Dr. Roy Schestowitz (of Techrights and Tuxmachines) for recomending myself and others to join GEMINI with a new capsule.
 
 ---
-Last updated: 2026-03-28
+Last updated: 2026-12-10

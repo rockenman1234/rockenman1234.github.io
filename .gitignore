@@ -10,3 +10,9 @@ dist/
 # Vite cache
 .vite/
 *.local
+
+# Secrets and private collection output — never commit these
+.env
+.env.*
+!.env.example
+private/

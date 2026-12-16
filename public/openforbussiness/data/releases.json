@@ -1,0 +1,832 @@
+[
+  {
+    "id": "openai-gpt",
+    "name": "OpenAI GPT (hosted control)",
+    "developer": "OpenAI",
+    "origin": "US",
+    "kind": "hosted",
+    "status": "candidate",
+    "checkpoint": "Hosted API model; exact served revision and provider model ID not recorded",
+    "pinnedRevision": null,
+    "upstreamBases": [],
+    "license": {
+      "spdx": null,
+      "name": "Proprietary provider terms",
+      "sourceId": "src-openai-models"
+    },
+    "rights": {
+      "run": {
+        "verdict": "conditional",
+        "note": "Use is sold as a hosted API and governed by the provider's terms.",
+        "sourceId": "src-openai-models"
+      },
+      "study": {
+        "verdict": "no",
+        "note": "Weights, training data and training code are not published.",
+        "sourceId": "src-openai-models"
+      },
+      "modify": {
+        "verdict": "no",
+        "note": "No weights are distributed, so the model cannot be modified locally.",
+        "sourceId": "src-openai-models"
+      },
+      "redistribute": {
+        "verdict": "no",
+        "note": "No weights are distributed, so there is nothing to redistribute.",
+        "sourceId": "src-openai-models"
+      }
+    },
+    "terms": {
+      "commercial": {
+        "verdict": "conditional",
+        "note": "Commercial use is governed by the provider's API and usage terms.",
+        "sourceId": "src-openai-models"
+      },
+      "attribution": {
+        "verdict": "not_applicable",
+        "note": "There is no weight license to attach an attribution condition to.",
+        "sourceId": "src-openai-models"
+      },
+      "branding": {
+        "verdict": "yes",
+        "note": "Provider names and marks stay with the provider; no trademark license is granted.",
+        "sourceId": "src-openai-models"
+      },
+      "upstream": {
+        "verdict": "not_applicable",
+        "note": "The API terms do not contemplate a downstream model release.",
+        "sourceId": "src-openai-models"
+      }
+    },
+    "artifacts": {
+      "weights": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-openai-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "tokenizer": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-openai-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "runtime": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-openai-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "trainingCode": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-openai-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "postTrainingCode": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-openai-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "dataInfo": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-openai-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "configs": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-openai-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "checkpoints": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-openai-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "evalMaterials": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-openai-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      }
+    },
+    "evidence": [
+      "src-openai-models"
+    ]
+  },
+  {
+    "id": "anthropic-claude",
+    "name": "Anthropic Claude (hosted control)",
+    "developer": "Anthropic",
+    "origin": "US",
+    "kind": "hosted",
+    "status": "candidate",
+    "checkpoint": "Hosted API model; exact served revision and provider model ID not recorded",
+    "pinnedRevision": null,
+    "upstreamBases": [],
+    "license": {
+      "spdx": null,
+      "name": "Proprietary provider terms",
+      "sourceId": "src-anthropic-models"
+    },
+    "rights": {
+      "run": {
+        "verdict": "conditional",
+        "note": "Use is sold as a hosted API and governed by the provider's terms.",
+        "sourceId": "src-anthropic-models"
+      },
+      "study": {
+        "verdict": "no",
+        "note": "Weights, training data and training code are not published.",
+        "sourceId": "src-anthropic-models"
+      },
+      "modify": {
+        "verdict": "no",
+        "note": "No weights are distributed, so the model cannot be modified locally.",
+        "sourceId": "src-anthropic-models"
+      },
+      "redistribute": {
+        "verdict": "no",
+        "note": "No weights are distributed, so there is nothing to redistribute.",
+        "sourceId": "src-anthropic-models"
+      }
+    },
+    "terms": {
+      "commercial": {
+        "verdict": "conditional",
+        "note": "Commercial use is governed by the provider's API and usage terms.",
+        "sourceId": "src-anthropic-models"
+      },
+      "attribution": {
+        "verdict": "not_applicable",
+        "note": "There is no weight license to attach an attribution condition to.",
+        "sourceId": "src-anthropic-models"
+      },
+      "branding": {
+        "verdict": "yes",
+        "note": "Provider names and marks stay with the provider; no trademark license is granted.",
+        "sourceId": "src-anthropic-models"
+      },
+      "upstream": {
+        "verdict": "not_applicable",
+        "note": "The API terms do not contemplate a downstream model release.",
+        "sourceId": "src-anthropic-models"
+      }
+    },
+    "artifacts": {
+      "weights": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-anthropic-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "tokenizer": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-anthropic-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "runtime": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-anthropic-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "trainingCode": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-anthropic-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "postTrainingCode": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-anthropic-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "dataInfo": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-anthropic-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "configs": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-anthropic-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "checkpoints": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-anthropic-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "evalMaterials": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-anthropic-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      }
+    },
+    "evidence": [
+      "src-anthropic-models"
+    ]
+  },
+  {
+    "id": "google-gemini",
+    "name": "Google Gemini (hosted control)",
+    "developer": "Google",
+    "origin": "US",
+    "kind": "hosted",
+    "status": "candidate",
+    "checkpoint": "Hosted API model; exact served revision and provider model ID not recorded",
+    "pinnedRevision": null,
+    "upstreamBases": [],
+    "license": {
+      "spdx": null,
+      "name": "Proprietary provider terms",
+      "sourceId": "src-gemini-models"
+    },
+    "rights": {
+      "run": {
+        "verdict": "conditional",
+        "note": "Use is sold as a hosted API and governed by the provider's terms.",
+        "sourceId": "src-gemini-models"
+      },
+      "study": {
+        "verdict": "no",
+        "note": "Weights, training data and training code are not published.",
+        "sourceId": "src-gemini-models"
+      },
+      "modify": {
+        "verdict": "no",
+        "note": "No weights are distributed, so the model cannot be modified locally.",
+        "sourceId": "src-gemini-models"
+      },
+      "redistribute": {
+        "verdict": "no",
+        "note": "No weights are distributed, so there is nothing to redistribute.",
+        "sourceId": "src-gemini-models"
+      }
+    },
+    "terms": {
+      "commercial": {
+        "verdict": "conditional",
+        "note": "Commercial use is governed by the provider's API and usage terms.",
+        "sourceId": "src-gemini-models"
+      },
+      "attribution": {
+        "verdict": "not_applicable",
+        "note": "There is no weight license to attach an attribution condition to.",
+        "sourceId": "src-gemini-models"
+      },
+      "branding": {
+        "verdict": "yes",
+        "note": "Provider names and marks stay with the provider; no trademark license is granted.",
+        "sourceId": "src-gemini-models"
+      },
+      "upstream": {
+        "verdict": "not_applicable",
+        "note": "The API terms do not contemplate a downstream model release.",
+        "sourceId": "src-gemini-models"
+      }
+    },
+    "artifacts": {
+      "weights": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-gemini-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "tokenizer": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-gemini-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "runtime": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-gemini-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "trainingCode": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-gemini-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "postTrainingCode": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-gemini-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "dataInfo": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-gemini-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "configs": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-gemini-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "checkpoints": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-gemini-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      },
+      "evalMaterials": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-gemini-models"
+        ],
+        "note": "No downloadable release; access is API-only."
+      }
+    },
+    "evidence": [
+      "src-gemini-models"
+    ]
+  },
+  {
+    "id": "meta-llama-3-1",
+    "name": "Meta Llama 3.1",
+    "developer": "Meta",
+    "origin": "US",
+    "kind": "weights",
+    "status": "verified",
+    "checkpoint": "meta-llama/Llama-3.1-8B-Instruct on Hugging Face; 70B and 405B siblings",
+    "pinnedRevision": null,
+    "upstreamBases": [],
+    "license": {
+      "spdx": "Llama-3.1",
+      "name": "Llama 3.1 Community License",
+      "sourceId": "src-llama31-license"
+    },
+    "rights": {
+      "run": {
+        "verdict": "yes",
+        "note": "§1.a grants a royalty-free license to use the Llama Materials.",
+        "sourceId": "src-llama31-license"
+      },
+      "study": {
+        "verdict": "partial",
+        "note": "Weights, configs and model code are available, but training data is not, so the system cannot be fully studied.",
+        "sourceId": "src-llama31-license"
+      },
+      "modify": {
+        "verdict": "yes",
+        "note": "§1.a permits derivative works and modifications.",
+        "sourceId": "src-llama31-license"
+      },
+      "redistribute": {
+        "verdict": "conditional",
+        "note": "Distribution requires the agreement, a \"Built with Llama\" notice and retained attribution; §2 adds a 700M-MAU condition.",
+        "sourceId": "src-llama31-license"
+      }
+    },
+    "terms": {
+      "commercial": {
+        "verdict": "conditional",
+        "note": "Commercial use is allowed, but above 700 million monthly active users a separate Meta license is required.",
+        "sourceId": "src-llama31-commercial"
+      },
+      "attribution": {
+        "verdict": "yes",
+        "note": "§1.b requires a copy of the agreement, a \"Built with Llama\" notice and a NOTICE file.",
+        "sourceId": "src-llama31-branding"
+      },
+      "branding": {
+        "verdict": "yes",
+        "note": "Derivative model names must begin with \"Llama\"; no other trademark license is granted.",
+        "sourceId": "src-llama31-branding"
+      },
+      "upstream": {
+        "verdict": "no",
+        "note": "The license covers Meta's Llama Materials directly; no third-party upstream terms apply.",
+        "sourceId": "src-llama31-license"
+      }
+    },
+    "artifacts": {
+      "weights": {
+        "availability": "available",
+        "license": "Llama 3.1 Community License",
+        "sourceIds": [
+          "src-hf-llama31"
+        ],
+        "note": "Gated download after accepting the license."
+      },
+      "tokenizer": {
+        "availability": "available",
+        "license": "Llama 3.1 Community License",
+        "sourceIds": [
+          "src-hf-llama31"
+        ],
+        "note": "tokenizer.json, tokenizer_config.json and generation_config.json present."
+      },
+      "runtime": {
+        "availability": "not_verified",
+        "license": null,
+        "sourceIds": [
+          "src-hf-llama31"
+        ],
+        "note": "No inference code in the model repository; a separate Meta code release was not verified."
+      },
+      "trainingCode": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-arxiv-llama3"
+        ],
+        "note": "The report describes the training stack; no training code is published with the weights."
+      },
+      "postTrainingCode": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-arxiv-llama3"
+        ],
+        "note": "Post-training is described in the report; the pipeline code is not released."
+      },
+      "dataInfo": {
+        "availability": "partial",
+        "license": null,
+        "sourceIds": [
+          "src-arxiv-llama3"
+        ],
+        "note": "Mixture proportions and sources are described at a high level; no dataset is released."
+      },
+      "configs": {
+        "availability": "available",
+        "license": "Llama 3.1 Community License",
+        "sourceIds": [
+          "src-hf-llama31"
+        ],
+        "note": "config.json and generation_config.json present."
+      },
+      "checkpoints": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-hf-llama31"
+        ],
+        "note": "Final base and instruct weights only; no intermediate training checkpoints."
+      },
+      "evalMaterials": {
+        "availability": "partial",
+        "license": null,
+        "sourceIds": [
+          "src-arxiv-llama3"
+        ],
+        "note": "Benchmark results are reported; no evaluation harness is published with the model."
+      }
+    },
+    "evidence": [
+      "src-llama31-license",
+      "src-hf-llama31",
+      "src-arxiv-llama3"
+    ]
+  },
+  {
+    "id": "deepseek-r1",
+    "name": "DeepSeek-R1",
+    "developer": "DeepSeek",
+    "origin": "CN",
+    "kind": "weights",
+    "status": "verified",
+    "checkpoint": "deepseek-ai/DeepSeek-R1 (671B total, MoE) on Hugging Face",
+    "pinnedRevision": null,
+    "upstreamBases": [
+      "DeepSeek-V3-Base"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "name": "MIT License",
+      "sourceId": "src-hf-r1"
+    },
+    "rights": {
+      "run": {
+        "verdict": "yes",
+        "note": "The MIT text grants use without field-of-use restriction.",
+        "sourceId": "src-hf-r1"
+      },
+      "study": {
+        "verdict": "partial",
+        "note": "Weights, configs and modelling code are available; training data and the RL recipe are only described in prose.",
+        "sourceId": "src-hf-r1"
+      },
+      "modify": {
+        "verdict": "yes",
+        "note": "The MIT text permits modification and derivative works.",
+        "sourceId": "src-hf-r1"
+      },
+      "redistribute": {
+        "verdict": "yes",
+        "note": "The MIT text permits redistribution with the copyright and permission notice.",
+        "sourceId": "src-hf-r1"
+      }
+    },
+    "terms": {
+      "commercial": {
+        "verdict": "yes",
+        "note": "The MIT text permits commercial use.",
+        "sourceId": "src-hf-r1"
+      },
+      "attribution": {
+        "verdict": "conditional",
+        "note": "MIT requires the copyright and permission notice in copies.",
+        "sourceId": "src-hf-r1"
+      },
+      "branding": {
+        "verdict": "no",
+        "note": "No naming or branding condition in the license.",
+        "sourceId": "src-hf-r1"
+      },
+      "upstream": {
+        "verdict": "no",
+        "note": "Base weights are DeepSeek's own; no third-party upstream terms recorded.",
+        "sourceId": "src-hf-r1"
+      }
+    },
+    "artifacts": {
+      "weights": {
+        "availability": "available",
+        "license": "MIT",
+        "sourceIds": [
+          "src-hf-r1"
+        ],
+        "note": "LICENSE file present in the repository."
+      },
+      "tokenizer": {
+        "availability": "available",
+        "license": "MIT",
+        "sourceIds": [
+          "src-hf-r1"
+        ],
+        "note": "tokenizer.json and tokenizer_config.json present."
+      },
+      "runtime": {
+        "availability": "partial",
+        "license": "MIT",
+        "sourceIds": [
+          "src-hf-r1"
+        ],
+        "note": "modelling and configuration code ship in the repository; no serving stack."
+      },
+      "trainingCode": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-hf-r1"
+        ],
+        "note": "No training code in the model repository; the report describes the pipeline without publishing it."
+      },
+      "postTrainingCode": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-arxiv-r1"
+        ],
+        "note": "The RL pipeline is described in the report; no code released."
+      },
+      "dataInfo": {
+        "availability": "partial",
+        "license": null,
+        "sourceIds": [
+          "src-arxiv-r1"
+        ],
+        "note": "The report describes pretraining and RL data; no dataset is published."
+      },
+      "configs": {
+        "availability": "available",
+        "license": "MIT",
+        "sourceIds": [
+          "src-hf-r1"
+        ],
+        "note": "config.json and generation_config.json present."
+      },
+      "checkpoints": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-hf-r1"
+        ],
+        "note": "Final weights only; no intermediate training checkpoints."
+      },
+      "evalMaterials": {
+        "availability": "partial",
+        "license": null,
+        "sourceIds": [
+          "src-arxiv-r1"
+        ],
+        "note": "Benchmark results are reported; no evaluation harness is published."
+      }
+    },
+    "evidence": [
+      "src-hf-r1",
+      "src-arxiv-r1",
+      "src-hf-r1-distill"
+    ]
+  },
+  {
+    "id": "mistral-small-3-1",
+    "name": "Mistral Small 3.1",
+    "developer": "Mistral AI",
+    "origin": "FR",
+    "kind": "weights",
+    "status": "candidate",
+    "checkpoint": "mistralai/Mistral-Small-3.1-24B-Instruct-2503 on Hugging Face",
+    "pinnedRevision": null,
+    "upstreamBases": [
+      "Mistral Small 3"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "name": "Apache License 2.0",
+      "sourceId": "src-hf-mistral"
+    },
+    "rights": {
+      "run": {
+        "verdict": "yes",
+        "note": "Apache-2.0 permits use for any purpose.",
+        "sourceId": "src-hf-mistral"
+      },
+      "study": {
+        "verdict": "partial",
+        "note": "Weights and configs are available; training data is not released.",
+        "sourceId": "src-hf-mistral"
+      },
+      "modify": {
+        "verdict": "yes",
+        "note": "Apache-2.0 permits modification and derivative works.",
+        "sourceId": "src-hf-mistral"
+      },
+      "redistribute": {
+        "verdict": "yes",
+        "note": "Apache-2.0 permits redistribution with the license and notices.",
+        "sourceId": "src-hf-mistral"
+      }
+    },
+    "terms": {
+      "commercial": {
+        "verdict": "yes",
+        "note": "The model card states commercial and non-commercial use are permitted.",
+        "sourceId": "src-hf-mistral"
+      },
+      "attribution": {
+        "verdict": "conditional",
+        "note": "Apache-2.0 requires the license and notices to be carried forward.",
+        "sourceId": "src-hf-mistral"
+      },
+      "branding": {
+        "verdict": "no",
+        "note": "No naming condition beyond the standard Apache-2.0 notices.",
+        "sourceId": "src-hf-mistral"
+      },
+      "upstream": {
+        "verdict": "no",
+        "note": "Built from Mistral Small 3, which is also Apache-2.0; no conflicting upstream terms recorded.",
+        "sourceId": "src-hf-mistral"
+      }
+    },
+    "artifacts": {
+      "weights": {
+        "availability": "available",
+        "license": "Apache-2.0",
+        "sourceIds": [
+          "src-hf-mistral"
+        ],
+        "note": ""
+      },
+      "tokenizer": {
+        "availability": "available",
+        "license": "Apache-2.0",
+        "sourceIds": [
+          "src-hf-mistral"
+        ],
+        "note": "Tokenizer files present."
+      },
+      "runtime": {
+        "availability": "not_verified",
+        "license": null,
+        "sourceIds": [
+          "src-hf-mistral"
+        ],
+        "note": "No inference code in the model repository; separate Mistral tooling was not audited."
+      },
+      "trainingCode": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-hf-mistral"
+        ],
+        "note": "No training code published with the weights."
+      },
+      "postTrainingCode": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-hf-mistral"
+        ],
+        "note": "No post-training code published."
+      },
+      "dataInfo": {
+        "availability": "not_verified",
+        "license": null,
+        "sourceIds": [
+          "src-hf-mistral"
+        ],
+        "note": "No detailed data statement located in the model card."
+      },
+      "configs": {
+        "availability": "available",
+        "license": "Apache-2.0",
+        "sourceIds": [
+          "src-hf-mistral"
+        ],
+        "note": "config.json and generation_config.json present."
+      },
+      "checkpoints": {
+        "availability": "not_released",
+        "license": null,
+        "sourceIds": [
+          "src-hf-mistral"
+        ],
+        "note": "Final weights only."
+      },
+      "evalMaterials": {
+        "availability": "partial",
+        "license": null,
+        "sourceIds": [
+          "src-hf-mistral"
+        ],
+        "note": "Benchmark results are reported; no evaluation harness is published."
+      }
+    },
+    "evidence": [
+      "src-hf-mistral"
+    ]
+  }
+]

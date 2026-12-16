@@ -551,50 +551,92 @@ pnpm run ofb:collect            # dry run, sends nothing</code></pre>
     <!-- ===== INTERVIEW ===== -->
     <section class="window ofb-section" id="interview" aria-labelledby="interview-title">
       <div class="title-bar">
-        <h2 class="title" id="interview-title">Interview: pending</h2>
+        <h2 class="title" id="interview-title">Interview</h2>
       </div>
       <div class="separator"></div>
       <div class="window-pane">
-        <div class="ofb-callout">
-          <p>
-            <strong>Questions sent. Responses pending.</strong> The questions below were emailed to
-            Richard Stallman. No answers have been received yet, and this page does not guess at them.
-            The quotations in the argument above come from his published essay, not from the interview.
+        <article class="ofb-question">
+          <h3>1. What is the preferred form for modifying a large language model?</h3>
+          <p class="ofb-note-line">
+            Suppose the developer releases the weights, tokenizer, and inference program under free
+            licenses, but withholds the training and post-training materials. Users can run it and
+            distribute their own adjusted versions, but they cannot rebuild the original. Is that
+            system free, partly free, or nonfree? Which missing materials would settle it?
           </p>
-          <p>
-            When the replies arrive they will be added here as written, with his consent to publish,
-            and with any disagreements published next to this project's records rather than merged
-            into them.
+          <blockquote class="ofb-quote-block">
+            &ldquo;We don&rsquo;t believe in defining &lsquo;levels&rsquo; of freedom &mdash; something
+            is either free/libre or it is not.&rdquo;
+            <cite><a href="https://yhetil.org/emacs-devel/E1vvSjI-0006CU-OF@fencepost.gnu.org/" rel="noopener noreferrer">Richard Stallman, emacs-devel mailing list, 25 February 2026</a></cite>
+          </blockquote>
+          <blockquote class="ofb-quote-block">
+            &ldquo;We believe that we cannot say a ML application is free unless all its training data
+            and the related scripts for processing it respect all users, following the four freedoms&hellip;
+            granting users the four freedoms may translate into a demand that the ML application&rsquo;s
+            release includes the model parameters that represent its training, and that users are
+            permitted to use and redistribute the parameters and modified versions of them.&rdquo;
+            <cite><a href="https://www.fsf.org/news/fsf-is-working-on-freedom-in-machine-learning-applications" rel="noopener noreferrer">Free Software Foundation, 22 October 2024</a></cite>
+          </blockquote>
+        </article>
+
+        <article class="ofb-question">
+          <h3>2. Which changes count as modifying the program?</h3>
+          <p class="ofb-note-line">
+            A user might edit the chat template, train and distribute an adapter, or rebuild the model
+            from an earlier checkpoint. Which of those are modification, and which are configuration or
+            extension? Does the answer change if a lasting change to a learned behavior requires
+            materials the developer withheld?
           </p>
-        </div>
-        <p>If one happens, it will appear here with a date, the participant's role, the consent basis, and a reviewed transcript.</p>
-        <ol class="ofb-list ofb-questions">
-          <li>
-            What is the preferred form for modifying a large language model? Suppose the developer
-            releases the weights, tokenizer, and inference program under free licenses, but withholds
-            the training and post-training materials. Users can run it and distribute their own
-            adjusted versions, but they cannot rebuild the original. Is that system free, partly free,
-            or nonfree? Which missing materials would settle it?
-          </li>
-          <li>
-            Which changes count as modifying the program? A user might edit the chat template, train
-            and distribute an adapter, or rebuild the model from an earlier checkpoint. Which of those
-            are modification, and which are configuration or extension? Does the answer change if a
-            lasting change to a learned behavior requires materials the developer withheld?
-          </li>
-          <li>
-            How do software freedom and privacy fit together here? If some training records should not
-            be published, is it enough to release their provenance, the selection rules, the processing
-            code, and a recipe that uses substitute data? Does your answer differ for ordinary
-            pretraining text and for examples written specifically to shape the model's responses?
-          </li>
-          <li>
-            What should copyleft cover? If someone distributes the original weights together with a
-            modified adapter, or merges that adapter into the weights before distributing them, what
-            should recipients receive as the preferred form for modification? Does a community-run
-            network service raise a separate question, even if it publishes its modifications?
-          </li>
-        </ol>
+          <blockquote class="ofb-quote-block">
+            &ldquo;The model parameters are not comprehensible as such by humans, so it is not practical
+            to study or adapt an ML application by analyzing or editing model parameters directly&hellip;
+            So, in practice, studying and adapting an ML application is usually done, for example, by
+            running it over different sets of prompt data, analyzing training data, and incrementally
+            training or retraining the model from scratch.&rdquo;
+            <cite><a href="https://www.fsf.org/news/fsf-is-working-on-freedom-in-machine-learning-applications" rel="noopener noreferrer">Free Software Foundation, 22 October 2024</a></cite>
+          </blockquote>
+        </article>
+
+        <article class="ofb-question">
+          <h3>3. How do software freedom and privacy fit together here?</h3>
+          <p class="ofb-note-line">
+            If some training records should not be published, is it enough to release their provenance,
+            the selection rules, the processing code, and a recipe that uses substitute data? Does your
+            answer differ for ordinary pretraining text and for examples written specifically to shape
+            the model&rsquo;s responses?
+          </p>
+          <blockquote class="ofb-quote-block">
+            &ldquo;It may be that some nonfree ML have valid moral reasons for not releasing training
+            data, such as personal medical data. In that case, we would describe the application as a
+            whole as nonfree. But using it could be ethically excusable if it helps you do a
+            specialized job that is vital for society, such as diagnosing disease or injury.&rdquo;
+            <cite><a href="https://www.fsf.org/news/fsf-is-working-on-freedom-in-machine-learning-applications" rel="noopener noreferrer">Free Software Foundation, 22 October 2024</a></cite>
+          </blockquote>
+        </article>
+
+        <article class="ofb-question">
+          <h3>4. What should copyleft cover?</h3>
+          <p class="ofb-note-line">
+            If someone distributes the original weights together with a modified adapter, or merges that
+            adapter into the weights before distributing them, what should recipients receive as the
+            preferred form for modification? Does a community-run network service raise a separate
+            question, even if it publishes its modifications?
+          </p>
+          <blockquote class="ofb-quote-block">
+            &ldquo;The LLMs that people mostly hear about are not released as free software. In fact,
+            mostly they are not released at all: copies are not available&hellip; Entrusting your own
+            computing activity to software running on someone else&rsquo;s server inherently subjugates
+            you, because you can&rsquo;t possibly modify that copy &mdash; even if it is a copy of a
+            free program. We call that scenario SaaSS, for &lsquo;Service as a Software
+            Substitute&rsquo; and we reject it.&rdquo;
+            <cite><a href="https://fossforce.com/2026/08/the-foss-force-interview-with-richard-stallman/" rel="noopener noreferrer">Richard Stallman, FOSS Force, 30 August 2026</a></cite>
+          </blockquote>
+          <blockquote class="ofb-quote-block">
+            &ldquo;Since January I&rsquo;ve heard of one LLM which seems to be released with freedom,
+            including the training inputs. If that checks out, we would describe it as
+            &lsquo;free.&rsquo;&rdquo;
+            <cite><a href="https://fossforce.com/2026/08/the-foss-force-interview-with-richard-stallman/" rel="noopener noreferrer">Richard Stallman, FOSS Force, 30 August 2026</a></cite>
+          </blockquote>
+        </article>
       </div>
     </section>
 

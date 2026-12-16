@@ -1046,3 +1046,13 @@ summary:focus-visible,
   text-decoration: underline;
   text-underline-offset: 2px;
 }
+
+.ofb-question {
+  border-top: 1px dotted var(--ofb-ink);
+  padding-top: 14px;
+  margin-top: 18px;
+}
+
+.ofb-question h3 {
+  margin-top: 0;
+}

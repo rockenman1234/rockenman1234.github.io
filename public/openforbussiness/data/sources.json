@@ -459,5 +459,32 @@
     "kind": "provider-docs",
     "accessed": "2026-12-16",
     "revision": "2026-08-17"
+  },
+  {
+    "id": "src-emacs-devel-rms-2026",
+    "issuer": "Richard Stallman, emacs-devel mailing list",
+    "title": "Re: Fully open LLMs (both training data and model) that would be suitable for LLM ELPA packages",
+    "url": "https://yhetil.org/emacs-devel/E1vvSjI-0006CU-OF@fencepost.gnu.org/",
+    "kind": "policy",
+    "accessed": "2026-12-16",
+    "revision": "25 Feb 2026"
+  },
+  {
+    "id": "src-fsf-ml-2024",
+    "issuer": "Free Software Foundation",
+    "title": "FSF is working on freedom in machine learning applications",
+    "url": "https://www.fsf.org/news/fsf-is-working-on-freedom-in-machine-learning-applications",
+    "kind": "policy",
+    "accessed": "2026-12-16",
+    "revision": "22 Oct 2024"
+  },
+  {
+    "id": "src-fossforce-rms-2026",
+    "issuer": "FOSS Force (interview with Richard Stallman)",
+    "title": "The FOSS Force Interview With Richard Stallman",
+    "url": "https://fossforce.com/2026/08/the-foss-force-interview-with-richard-stallman/",
+    "kind": "policy",
+    "accessed": "2026-12-16",
+    "revision": "30 Aug 2026"
   }
 ]

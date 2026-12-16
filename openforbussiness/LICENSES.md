@@ -10,17 +10,13 @@ owned by this project, and what is quoted from someone else.
 | Site code (validation, rendering, theme, client enhancement) | `src/ofb/` | Follows the repository license, GPL-3.0 (`/LICENSE-GPL.md`, `package.json`). |
 | Collection and export tooling | `scripts/ofb/` | Follows the repository license, GPL-3.0. |
 | Tests | `tests/ofb.test.mjs` | Follows the repository license, GPL-3.0. |
-| Research records (sources, releases, deployments, prompts, runs, timeline) | `public/openforbussiness/data/` | **No license chosen yet.** |
-| Case-study prose, methodology text, README | `openforbussiness/` | **No license chosen yet.** |
+| Research records (sources, releases, deployments, prompts, runs, timeline) | `public/openforbussiness/data/` | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Case-study prose, methodology text, README | `openforbussiness/` | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 
-The research records and prose are deliberately left without a chosen license. The owner has not
-selected terms for them, and this project will not pick a license on the owner's behalf. Until a
-choice is made, default copyright applies: the material may be read and cited, but not
-redistributed as a derivative dataset.
-
-When the owner chooses, replace the two rows above with the chosen license and add the
-corresponding license file next to this one. Suggested only as options, not as a decision:
-CC BY 4.0 for prose, CC0 or CC BY 4.0 for the JSON records.
+The research records and prose are licensed under
+[Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/).
+You may share and adapt them, including commercially, provided you give credit and license
+derivatives under the same terms.
 
 ## Third-party material
 

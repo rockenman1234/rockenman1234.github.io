@@ -85,9 +85,10 @@ No aggregate openness score exists, and validation rejects any field named `scor
 - No release has a pinned revision hash (`pinnedRevision: null` everywhere).
 - No evaluation run has been executed; published totals are zero.
 - The interview is pending; there are no answers, quotations, consent or endorsement.
-- The License for project-owned material is not chosen yet. See `LICENSES.md`.
+- Project-owned research material is licensed under CC BY-SA 4.0. See `LICENSES.md`.
 
 ## License
 
-Project-owned research material has no chosen license yet. See `LICENSES.md`. Third-party
+Project-owned research material is licensed under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See `LICENSES.md`. Third-party
 documents quoted or linked here remain under their own terms; nothing is relicensed by this project.

@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: 'unsafe-inline' 'unsafe-eval'; worker-src 'self' blob:;" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Open for Business: how openness flipped sides in the AI race</title>
+  <title>Open for Business: how &ldquo;Openness&rdquo; flipped sides in the AI race</title>
   <meta name="description" content="One page report on what language model releases let you run, study, modify and redistribute, plus what 18 hosted models did with four prompts." />
   <link rel="canonical" href="https://alexj.io/openforbussiness/" />
   <link rel="shortcut icon" type="image/png" href="/images/favicon.ico" />
@@ -26,7 +26,7 @@
       <div class="separator"></div>
       <div class="window-pane">
         <p class="ofb-meta">Working title. Data review 2026-12-10. This is not a scientific study.</p>
-        <h2 class="ofb-display">How Openness Flipped Sides in the U.S.-China AI Race</h2>
+        <h2 class="ofb-display">How &ldquo;Openness&rdquo; Flipped Sides in the U.S.-China AI Race</h2>
         <p class="ofb-lede">
           One page. It compares what each model release lets you run, study, modify and redistribute,
           then reports what eighteen hosted models actually did with four prompts.
@@ -396,7 +396,7 @@
     <!-- ===== TIMELINE ===== -->
     <section class="window ofb-section" id="timeline" aria-labelledby="timeline-title">
       <div class="title-bar">
-        <h2 class="title" id="timeline-title">Timeline 2020 to 2025</h2>
+        <h2 class="title" id="timeline-title">Timeline 2020 to 2026</h2>
       </div>
       <div class="separator"></div>
       <div class="window-pane">
@@ -606,6 +606,54 @@ pnpm run ofb:collect            # dry run, sends nothing</code></pre>
             network service raise a separate question, even if it publishes its modifications?
           </li>
         </ol>
+      </div>
+    </section>
+
+    <!-- ===== CONCLUSION ===== -->
+    <section class="window ofb-section" id="conclusion" aria-labelledby="conclusion-title">
+      <div class="title-bar">
+        <h2 class="title" id="conclusion-title">Conclusion</h2>
+      </div>
+      <div class="separator"></div>
+      <div class="window-pane">
+        <p class="ofb-lede">
+          The Chinese models are as good as their American and European counterparts. The difference
+          is what they will and will not do for you.
+        </p>
+
+        <p>
+          Nothing in this test found a capability gap. Every route, Chinese, American and European,
+          answered the control. On the historical prompts, the Chinese models that answered did so as
+          fully as the American and European ones. The 2026 release record points the same way: Kimi
+          K3, Qwen3.8, GLM-5.3 and DeepSeek-V4.1-Flash sit alongside the U.S. flagships in their
+          makers' benchmark tables, and Qwen3.8 landed third on two independent leaderboards. If you
+          need a model that codes, does math, or works through a data problem, a Chinese model is a
+          serious first choice.
+        </p>
+
+        <div class="ofb-callout ofb-critique">
+          <h3>The catch is not quality. It is what the model will refuse to tell you.</h3>
+          <p>
+            In this test, five of ten Chinese routes blocked or refused the Tiananmen question. GLM
+            returned an empty body on every historical prompt while answering the control. DeepSeek
+            and Kimi went silent on Ukraine. The same behavior appeared on American hosted
+            infrastructure, so it travels with the model, not the server.
+          </p>
+        </div>
+
+        <h3>What that means in practice</h3>
+        <ul class="ofb-list">
+          <li><strong>Use them where the answer can be checked.</strong> Coding, math, data work, translation, first drafts. If you can run the output and see whether it works, a refusal risk costs you little.</li>
+          <li><strong>Do not use them for history homework, civics, or political analysis.</strong> Not because they lack the ability, but because on questions that touch Chinese politics they may refuse, block, or return an empty body, and you cannot tell from the outside which one you will get.</li>
+          <li><strong>Do not read a refusal as ignorance.</strong> A blocked answer is a policy choice, not a missing skill. The same model will answer a harder question about another country without hesitation.</li>
+          <li><strong>Treat a silent or evasive answer as a warning.</strong> If a model will not discuss one contested event, it is probably not the tool for a paper that depends on independent judgment about contested events.</li>
+        </ul>
+
+        <p>
+          This is a recommendation drawn from 72 single observations and the published release
+          records. It is not a benchmark and not a scientific study. But the pattern is not subtle:
+          the capability is there. What they are willing to do with it is not uniform.
+        </p>
       </div>
     </section>
   </main>

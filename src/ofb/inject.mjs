@@ -61,6 +61,7 @@ function nav(current) {
             <li role="menu-item"><a href="#method">Method and limits</a></li>
             <li role="menu-item"><a href="#reproduce">Reproduce</a></li>
             <li role="menu-item"><a href="#interview">Interview</a></li>
+            <li role="menu-item"><a href="#conclusion">Conclusion</a></li>
             <li role="menu-item" class="divider"><a href="/">alexj.io</a></li>
           </ul>
         </li>

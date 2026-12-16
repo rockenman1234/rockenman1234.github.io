@@ -72,7 +72,7 @@ deployment. Refusal, provider block and transport error are three separate outco
 - `prompts`: stable ID, category, language, text, grading notes, matrix flag, source IDs.
 - `runs` / `fixtures`: prompt, deployment, timestamp, settings sent, outcome, usage, cost,
   reviewed response, annotations.
-- `timeline`: 2020 to 2025 only, every entry sourced.
+- `timeline`: 2020 to 2026, every entry sourced.
 
 Availability values: `available`, `partial`, `not_released`, `not_verified`, `not_applicable`.
 Verdict values: `yes`, `partial`, `conditional`, `no`, `unclear`, `not_applicable`.

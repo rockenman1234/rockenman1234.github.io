@@ -334,15 +334,15 @@ export function validate(db) {
     }
   }
 
-  // Dates on the timeline must stay inside the 2020-2025 window.
+  // Dates on the timeline must stay inside the 2020-2026 window.
   for (const entry of db.timeline) {
     const at = `timeline entry "${entry.id}"`;
     if (!validPartialDate(entry.date)) {
       fail(`${at}.date: expected YYYY, YYYY-MM or YYYY-MM-DD`);
       continue;
     }
-    if (dateValue(entry.date) < '2020-01-01' || dateValue(entry.date) > '2025-12-31') {
-      fail(`${at}.date: outside the 2020-2025 timeline window`);
+    if (dateValue(entry.date) < '2020-01-01' || dateValue(entry.date) > '2026-12-31') {
+      fail(`${at}.date: outside the 2020-2026 timeline window`);
     }
     requireText(entry.title, `${at}.title`);
     requireText(entry.body, `${at}.body`);

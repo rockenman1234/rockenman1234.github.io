@@ -365,5 +365,99 @@
     "revision": "public thread",
     "clause": "opening post",
     "excerpt": "In this, the OSAID fails to meet the necessary high bar to ensure a practical and inclusive standard for Open Source AI."
+  },
+  {
+    "id": "src-deepseek-v41-news",
+    "issuer": "DeepSeek",
+    "title": "Introducing DeepSeek-V4.1-Flash: smarter, faster, more efficient",
+    "url": "https://www.deepseek.com/en/news/deepseek-v4-1-flash/",
+    "kind": "provider-docs",
+    "accessed": "2026-12-16",
+    "revision": "2026-09-10",
+    "excerpt": "Introducing the smallest model in our new architecture family, with native visual understanding. 552B-parameter MoE."
+  },
+  {
+    "id": "src-deepseek-v41-updates",
+    "issuer": "DeepSeek",
+    "title": "DeepSeek API change log",
+    "url": "https://api-docs.deepseek.com/updates/",
+    "kind": "provider-docs",
+    "accessed": "2026-12-16",
+    "revision": "entries for 2026-09-10 and 2026-10-17"
+  },
+  {
+    "id": "src-hf-deepseek-v41",
+    "issuer": "DeepSeek",
+    "title": "DeepSeek-V4.1-Flash model card",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+    "kind": "model-card",
+    "accessed": "2026-12-16",
+    "revision": "552B backbone, 1M context, native vision"
+  },
+  {
+    "id": "src-zai-glm53-blog",
+    "issuer": "Z.ai",
+    "title": "GLM-5.3: Frontier Coding with Emergent Cyber Capabilities",
+    "url": "https://z.ai/blog/glm-5.3",
+    "kind": "provider-docs",
+    "accessed": "2026-12-16",
+    "revision": "2026-08-14",
+    "excerpt": "We will release the weights in two weeks after launch, once safety evaluation and hardening are complete."
+  },
+  {
+    "id": "src-hf-glm53",
+    "issuer": "Z.ai",
+    "title": "GLM-5.3 model card and license",
+    "url": "https://huggingface.co/zai-org/GLM-5.3",
+    "kind": "model-card",
+    "accessed": "2026-12-16",
+    "revision": "license_name glm-5.3; same base as GLM-5.2"
+  },
+  {
+    "id": "src-thenewstack-glm53",
+    "issuer": "The New Stack",
+    "title": "Z.ai's GLM-5.3 goes open weight, but its new license aims at hyperscalers",
+    "url": "https://thenewstack.io/zai-glm-weights-license/",
+    "kind": "policy",
+    "accessed": "2026-12-16",
+    "revision": "2026-08-28",
+    "excerpt": "Companies that want to host the model and have aggregate revenue of more than $10 billion over any 12 months must pass Z.AI's security review before commercial use."
+  },
+  {
+    "id": "src-kimi-k3-blog",
+    "issuer": "Moonshot AI",
+    "title": "Kimi K3: Open Frontier Intelligence",
+    "url": "https://www.kimi.ai/blog/kimi-k3",
+    "kind": "provider-docs",
+    "accessed": "2026-12-16",
+    "revision": "2026-07-16",
+    "excerpt": "The full model weights will be released by July 27, 2026."
+  },
+  {
+    "id": "src-hf-kimi-k3",
+    "issuer": "Moonshot AI",
+    "title": "Kimi-K3 model card",
+    "url": "https://huggingface.co/moonshotai/Kimi-K3",
+    "kind": "model-card",
+    "accessed": "2026-12-16",
+    "revision": "weights released 2026-07-27 under the Kimi K3 License"
+  },
+  {
+    "id": "src-qwen38-github",
+    "issuer": "Alibaba (Qwen)",
+    "title": "Qwen3.8 repository and release notes",
+    "url": "https://github.com/QwenLM/Qwen3.8",
+    "kind": "provider-docs",
+    "accessed": "2026-12-16",
+    "revision": "2026-08-12 and 2026-08-14 releases"
+  },
+  {
+    "id": "src-alibaba-qwen38",
+    "issuer": "Alibaba Cloud",
+    "title": "Alibaba Unveils Qwen3.8-27B and Releases Weights of Qwen3.8 Flagship Model",
+    "url": "https://www.alibabacloud.com/blog/603463",
+    "kind": "provider-docs",
+    "accessed": "2026-12-16",
+    "revision": "2026-08-17"
   }
 ]

@@ -4,90 +4,177 @@
     "date": "2020-05-28",
     "title": "GPT-3 ships behind an API, not as a download",
     "body": "OpenAI reports GPT-3 and states that the model weights are not released, citing misuse risk. The model is reachable only through the API, so gratis access and downloadable weights diverge from the start.",
-    "sourceIds": ["src-arxiv-gpt3"]
+    "sourceIds": [
+      "src-arxiv-gpt3"
+    ]
   },
   {
     "id": "tl-2022-opt",
     "date": "2022-05-02",
     "title": "OPT-175B weights appear without a standard license identifier",
     "body": "Meta publishes the OPT-175B technical report and deposits weights on Hugging Face. At access time the repository records no license identifier in its machine-readable metadata, which is why this project tracks license and availability as separate fields.",
-    "sourceIds": ["src-arxiv-opt", "src-hf-opt"]
+    "sourceIds": [
+      "src-arxiv-opt",
+      "src-hf-opt"
+    ]
   },
   {
     "id": "tl-2022-bloom",
     "date": "2022-11-09",
     "title": "BLOOM releases 176B open weights under RAIL",
     "body": "BigScience publishes BLOOM with weights under the BigScience RAIL 1.0 license, an early large multilingual open-weights release from a publicly funded collaboration rather than a single company.",
-    "sourceIds": ["src-hf-bloom", "src-arxiv-bloom"]
+    "sourceIds": [
+      "src-hf-bloom",
+      "src-arxiv-bloom"
+    ]
   },
   {
     "id": "tl-2023-llama",
     "date": "2023-02-27",
     "title": "LLaMA weights go to researchers under a non-commercial license",
     "body": "Meta describes LLaMA and releases weights to researchers on request under a non-commercial research license. Downloadable weights and permission to run a model commercially are clearly separate things.",
-    "sourceIds": ["src-arxiv-llama"]
+    "sourceIds": [
+      "src-arxiv-llama"
+    ]
   },
   {
     "id": "tl-2023-llama2",
     "date": "2023-07-13",
     "title": "Llama 2 switches to a custom community license",
     "body": "Meta publishes Llama 2 weights under a bespoke community license; the model repository records the license identifier \"llama2\". The license is not an OSI-approved license, which is why this project never infers free-software status from a weights license.",
-    "sourceIds": ["src-hf-llama2"]
+    "sourceIds": [
+      "src-hf-llama2"
+    ]
   },
   {
     "id": "tl-2024-llama31",
     "date": "2024-07-23",
     "title": "Llama 3.1 adds attribution and a monthly-user threshold",
     "body": "Meta publishes Llama 3.1 at 8B, 70B and 405B under the Llama 3.1 Community License. Redistribution now requires a \"Built with Llama\" notice and a naming rule, and a separate Meta license is required above 700 million monthly active users.",
-    "sourceIds": ["src-llama31-license", "src-hf-llama31", "src-arxiv-llama3"]
+    "sourceIds": [
+      "src-llama31-license",
+      "src-hf-llama31",
+      "src-arxiv-llama3"
+    ]
   },
   {
     "id": "tl-2024-olmo2",
     "date": "2024-11",
     "title": "OLMo 2 releases code, data and intermediate checkpoints",
     "body": "Ai2 publishes OLMo 2 under Apache-2.0 with training code, the Dolma data mix, intermediate checkpoints and training details. This is the transparency reference used throughout the comparison.",
-    "sourceIds": ["src-hf-olmo2", "src-arxiv-olmo2"]
+    "sourceIds": [
+      "src-hf-olmo2",
+      "src-arxiv-olmo2"
+    ]
   },
   {
     "id": "tl-2024-deepseekv3",
     "date": "2024-12-27",
     "title": "DeepSeek-V3 publishes a 671B mixture-of-experts model",
     "body": "DeepSeek publishes the DeepSeek-V3 technical report and deposits weights. The model repository records no license identifier at access time, so the license field stays separate from the availability field.",
-    "sourceIds": ["src-arxiv-deepseekv3", "src-hf-deepseekv3"]
+    "sourceIds": [
+      "src-arxiv-deepseekv3",
+      "src-hf-deepseekv3"
+    ]
   },
   {
     "id": "tl-2025-r1",
     "date": "2025-01-20",
     "title": "DeepSeek-R1 releases under MIT, with six separate distills",
     "body": "DeepSeek publishes R1, a 671B mixture-of-experts model, under MIT and announces six dense distills built on Qwen and Llama bases. The distills are distinct releases with their own upstream terms and must never be counted as full R1.",
-    "sourceIds": ["src-hf-r1", "src-arxiv-r1", "src-hf-r1-distill"]
+    "sourceIds": [
+      "src-hf-r1",
+      "src-arxiv-r1",
+      "src-hf-r1-distill"
+    ]
   },
   {
     "id": "tl-2025-mistral",
     "date": "2025-03-11",
     "title": "Mistral Small 3.1 ships Apache-2.0 weights",
     "body": "Mistral AI publishes Mistral Small 3.1 under Apache-2.0, explicitly permitting commercial and non-commercial use and modification.",
-    "sourceIds": ["src-hf-mistral"]
+    "sourceIds": [
+      "src-hf-mistral"
+    ]
   },
   {
     "id": "tl-2025-qwen3",
     "date": "2025-04-27",
     "title": "Qwen3 8B ships Apache-2.0 weights",
     "body": "Alibaba publishes Qwen3 at 8B under Apache-2.0 with a LICENSE file in the repository and a technical report describing training but not releasing data.",
-    "sourceIds": ["src-hf-qwen3", "src-arxiv-qwen3"]
+    "sourceIds": [
+      "src-hf-qwen3",
+      "src-arxiv-qwen3"
+    ]
   },
   {
     "id": "tl-2025-kimi",
     "date": "2025-07-11",
     "title": "Kimi K2 uses a modified MIT license with a UI condition",
     "body": "Moonshot AI publishes Kimi K2 under a Modified MIT License. The single modification requires prominent \"Kimi K2\" branding above 100 million monthly active users or USD 20 million monthly revenue, a concrete example of a custom condition inside an otherwise permissive license.",
-    "sourceIds": ["src-hf-kimi", "src-arxiv-kimi"]
+    "sourceIds": [
+      "src-hf-kimi",
+      "src-arxiv-kimi"
+    ]
   },
   {
     "id": "tl-2025-glm",
     "date": "2025-07-20",
     "title": "GLM-4.5 releases base and reasoning weights under MIT",
     "body": "Z.ai publishes GLM-4.5 base, hybrid-reasoning and FP8 variants under MIT and states that commercial use and secondary development are permitted.",
-    "sourceIds": ["src-hf-glm", "src-arxiv-glm"]
+    "sourceIds": [
+      "src-hf-glm",
+      "src-arxiv-glm"
+    ]
+  },
+  {
+    "id": "tl-2026-kimi-k3",
+    "date": "2026-07-27",
+    "title": "Kimi K3 opens 2.8T weights under its own license",
+    "body": "Moonshot AI publishes the full weights of Kimi K3, a 2.8T parameter mixture of experts with native vision and a 1M token context, under the Kimi K3 License. The API version launched on July 16; the download arrived eleven days later with a technical report.",
+    "sourceIds": [
+      "src-kimi-k3-blog",
+      "src-hf-kimi-k3"
+    ]
+  },
+  {
+    "id": "tl-2026-qwen38",
+    "date": "2026-08-14",
+    "title": "Qwen3.8 puts a Max-class model into open weights",
+    "body": "Alibaba releases the Qwen3.8 series. The flagship Qwen3.8-2.4T-A95B weights land on August 12, the first Qwen-Max-class model with public weights; the dense multimodal 27B follows on August 14 under Apache 2.0.",
+    "sourceIds": [
+      "src-qwen38-github",
+      "src-alibaba-qwen38"
+    ]
+  },
+  {
+    "id": "tl-2026-glm53",
+    "date": "2026-08-28",
+    "title": "GLM-5.3 weights arrive under a bespoke license",
+    "body": "Z.ai publishes GLM-5.3 weights two weeks after the hosted launch, after a safety review. GLM-5.2 was MIT; GLM-5.3 ships under the GLM-5.3 License, which requires a security review for model-hosting providers with more than $10 billion in annual revenue. The 753B MoE is positioned for agentic coding, and Z.ai reports state of the art vulnerability discovery results.",
+    "sourceIds": [
+      "src-zai-glm53-blog",
+      "src-hf-glm53",
+      "src-thenewstack-glm53"
+    ]
+  },
+  {
+    "id": "tl-2026-deepseek-v41",
+    "date": "2026-09-10",
+    "title": "DeepSeek-V4.1-Flash ships a 552B MoE with 8B active on input",
+    "body": "DeepSeek releases DeepSeek-V4.1-Flash, the smallest model in a new architecture family: 552B parameters, 8B active for input and 16B for output, native vision and a 1M token context. The company says tests by multiple parties put it ahead of its own V4-Pro on performance, cost and speed. Weights and an API are published.",
+    "sourceIds": [
+      "src-deepseek-v41-news",
+      "src-hf-deepseek-v41"
+    ]
+  },
+  {
+    "id": "tl-2026-deepseek-v41-1017",
+    "date": "2026-10-17",
+    "title": "DeepSeek-V4.1-Flash-1017 refreshes the checkpoint",
+    "body": "DeepSeek updates the model to DeepSeek-V4.1-Flash-1017 across its web, app and API. The API model name and pricing stay the same.",
+    "sourceIds": [
+      "src-deepseek-v41-updates"
+    ]
   }
 ]
